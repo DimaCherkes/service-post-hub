@@ -1,0 +1,42 @@
+package com.posthub.iamservice.mapper;
+
+import com.posthub.iamservice.model.dto.post.PostDTO;
+import com.posthub.iamservice.model.dto.post.PostSearchDTO;
+import com.posthub.iamservice.model.entity.Post;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.request.post.NewPostRequest;
+import com.posthub.iamservice.model.request.post.UpdatePostRequest;
+import org.hibernate.type.descriptor.DateTimeUtils;
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+import org.mapstruct.MappingTarget;
+import org.mapstruct.NullValuePropertyMappingStrategy;
+
+import java.util.Objects;
+
+@Mapper(
+        componentModel = "spring",
+        nullValuePropertyMappingStrategy = NullValuePropertyMappingStrategy.IGNORE,
+        imports = {DateTimeUtils.class, Objects.class}
+)
+public interface PostMapper {
+
+    PostDTO toPostDTO(Post post);
+
+    @Mapping(target = "id", ignore = true)
+    @Mapping(target = "createdAt", ignore = true)
+    @Mapping(target = "updatedAt", ignore = true)
+    @Mapping(target = "deleted", ignore = true)
+    @Mapping(target = "user", source = "user")
+    @Mapping(target = "createdBy", source = "createdBy")
+    Post createPost(NewPostRequest newPostRequest, User user, String createdBy);
+
+    @Mapping(target = "id", ignore = true)
+    @Mapping(target = "createdAt", ignore = true)
+    void updatePost(@MappingTarget Post post, UpdatePostRequest updatePostRequest);
+
+    @Mapping(target = "isDeleted", source = "deleted")
+    @Mapping(target = "createdBy", source = "user.username")
+    PostSearchDTO toPostSearchDTO(Post post);
+
+}

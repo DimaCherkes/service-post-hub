@@ -13,7 +13,7 @@
     <description>Aggregator project for Service Post Hub microservices</description>
 
     <modules>
-        <module>iam_service</module>
+        <module>iam-service</module>
         <module>utils-service</module>
         <module>api-gateway</module>
     </modules>
