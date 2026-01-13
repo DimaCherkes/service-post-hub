@@ -1,9 +1,9 @@
-package com.posthub.iam_service.config;
+package com.posthub.iamservice.config;
 
-import com.posthub.iam_service.security.filter.JwtRequestFilter;
-import com.posthub.iam_service.security.handler.AccessRestrictionHandler;
-import com.posthub.iam_service.service.UserService;
-import com.posthub.iam_service.service.model.IamServiceUserRole;
+import com.posthub.iamservice.security.filter.JwtRequestFilter;
+import com.posthub.iamservice.security.handler.AccessRestrictionHandler;
+import com.posthub.iamservice.service.UserService;
+import com.posthub.iamservice.service.model.IamServiceUserRole;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

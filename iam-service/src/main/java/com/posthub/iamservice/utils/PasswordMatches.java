@@ -1,6 +1,6 @@
-package com.posthub.iam_service.utils;
+package com.posthub.iamservice.utils;
 
-import com.posthub.iam_service.security.validation.PasswordMatchesValidator;
+import com.posthub.iamservice.security.validation.PasswordMatchesValidator;
 import jakarta.validation.Constraint;
 import jakarta.validation.Payload;
 

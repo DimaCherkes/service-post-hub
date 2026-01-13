@@ -1,12 +1,12 @@
-package com.posthub.iam_service.service.impl;
+package com.posthub.iamservice.service.impl;
 
-import com.posthub.iam_service.model.constants.ApiErrorMessage;
-import com.posthub.iam_service.model.entity.RefreshToken;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.exception.NotFoundException;
-import com.posthub.iam_service.repository.RefreshTokenRepository;
-import com.posthub.iam_service.service.RefreshTokenService;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.model.constants.ApiErrorMessage;
+import com.posthub.iamservice.model.entity.RefreshToken;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.exception.NotFoundException;
+import com.posthub.iamservice.repository.RefreshTokenRepository;
+import com.posthub.iamservice.service.RefreshTokenService;
+import com.posthub.iamservice.utils.ApiUtils;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;

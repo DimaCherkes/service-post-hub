@@ -1,4 +1,4 @@
-package com.posthub.iam_service.security;
+package com.posthub.iamservice.security;
 
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 

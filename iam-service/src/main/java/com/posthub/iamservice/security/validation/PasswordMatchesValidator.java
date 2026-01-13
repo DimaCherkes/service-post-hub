@@ -1,7 +1,7 @@
-package com.posthub.iam_service.security.validation;
+package com.posthub.iamservice.security.validation;
 
-import com.posthub.iam_service.model.request.user.RegistrationUserRequest;
-import com.posthub.iam_service.utils.PasswordMatches;
+import com.posthub.iamservice.model.request.user.RegistrationUserRequest;
+import com.posthub.iamservice.utils.PasswordMatches;
 import jakarta.validation.ConstraintValidator;
 import jakarta.validation.ConstraintValidatorContext;
 

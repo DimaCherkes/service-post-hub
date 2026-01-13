@@ -1,6 +1,6 @@
-package com.posthub.iam_service.model.dto.comment;
+package com.posthub.iamservice.model.dto.comment;
 
-import com.posthub.iam_service.model.dto.post.PostOwnerDTO;
+import com.posthub.iamservice.model.dto.post.PostOwnerDTO;
 import lombok.*;
 
 import java.io.Serializable;

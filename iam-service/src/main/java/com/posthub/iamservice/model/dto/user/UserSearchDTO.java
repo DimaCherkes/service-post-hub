@@ -1,7 +1,7 @@
-package com.posthub.iam_service.model.dto.user;
+package com.posthub.iamservice.model.dto.user;
 
-import com.posthub.iam_service.model.dto.role.RoleDTO;
-import com.posthub.iam_service.model.enums.RegistrationStatus;
+import com.posthub.iamservice.model.dto.role.RoleDTO;
+import com.posthub.iamservice.model.enums.RegistrationStatus;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

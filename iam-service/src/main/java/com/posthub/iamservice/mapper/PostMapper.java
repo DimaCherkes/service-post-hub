@@ -1,11 +1,11 @@
-package com.posthub.iam_service.mapper;
+package com.posthub.iamservice.mapper;
 
-import com.posthub.iam_service.model.dto.post.PostDTO;
-import com.posthub.iam_service.model.dto.post.PostSearchDTO;
-import com.posthub.iam_service.model.entity.Post;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.request.post.NewPostRequest;
-import com.posthub.iam_service.model.request.post.UpdatePostRequest;
+import com.posthub.iamservice.model.dto.post.PostDTO;
+import com.posthub.iamservice.model.dto.post.PostSearchDTO;
+import com.posthub.iamservice.model.entity.Post;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.request.post.NewPostRequest;
+import com.posthub.iamservice.model.request.post.UpdatePostRequest;
 import org.hibernate.type.descriptor.DateTimeUtils;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

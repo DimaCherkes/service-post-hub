@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.dto.post;
+package com.posthub.iamservice.model.dto.post;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

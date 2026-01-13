@@ -1,6 +1,6 @@
-package com.posthub.iam_service.repository;
+package com.posthub.iamservice.repository;
 
-import com.posthub.iam_service.model.entity.RefreshToken;
+import com.posthub.iamservice.model.entity.RefreshToken;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

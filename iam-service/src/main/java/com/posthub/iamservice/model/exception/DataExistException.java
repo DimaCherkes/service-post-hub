@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.exception;
+package com.posthub.iamservice.model.exception;
 
 public class DataExistException extends RuntimeException {
     public DataExistException(String message) {

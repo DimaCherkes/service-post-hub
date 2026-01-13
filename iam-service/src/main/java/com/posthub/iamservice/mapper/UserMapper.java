@@ -1,15 +1,15 @@
-package com.posthub.iam_service.mapper;
+package com.posthub.iamservice.mapper;
 
-import com.posthub.iam_service.model.dto.role.RoleDTO;
-import com.posthub.iam_service.model.dto.user.UserDTO;
-import com.posthub.iam_service.model.dto.user.UserProfileDTO;
-import com.posthub.iam_service.model.dto.user.UserSearchDTO;
-import com.posthub.iam_service.model.entity.Role;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.enums.RegistrationStatus;
-import com.posthub.iam_service.model.request.user.NewUserRequest;
-import com.posthub.iam_service.model.request.user.RegistrationUserRequest;
-import com.posthub.iam_service.model.request.user.UpdateUserRequest;
+import com.posthub.iamservice.model.dto.role.RoleDTO;
+import com.posthub.iamservice.model.dto.user.UserDTO;
+import com.posthub.iamservice.model.dto.user.UserProfileDTO;
+import com.posthub.iamservice.model.dto.user.UserSearchDTO;
+import com.posthub.iamservice.model.entity.Role;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.enums.RegistrationStatus;
+import com.posthub.iamservice.model.request.user.NewUserRequest;
+import com.posthub.iamservice.model.request.user.RegistrationUserRequest;
+import com.posthub.iamservice.model.request.user.UpdateUserRequest;
 import org.hibernate.type.descriptor.DateTimeUtils;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

@@ -1,7 +1,7 @@
-package com.posthub.iam_service.controller;
+package com.posthub.iamservice.controller;
 
-import com.posthub.iam_service.model.constants.ApiLogMessage;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.model.constants.ApiLogMessage;
+import com.posthub.iamservice.utils.ApiUtils;
 import io.swagger.v3.oas.annotations.Hidden;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

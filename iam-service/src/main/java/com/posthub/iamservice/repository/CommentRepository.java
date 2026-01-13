@@ -1,6 +1,6 @@
-package com.posthub.iam_service.repository;
+package com.posthub.iamservice.repository;
 
-import com.posthub.iam_service.model.entity.Comment;
+import com.posthub.iamservice.model.entity.Comment;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.stereotype.Repository;

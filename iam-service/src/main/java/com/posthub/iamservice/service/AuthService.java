@@ -1,8 +1,8 @@
-package com.posthub.iam_service.service;
+package com.posthub.iamservice.service;
 
-import com.posthub.iam_service.model.request.user.LoginRequest;
-import com.posthub.iam_service.model.dto.user.UserProfileDTO;
-import com.posthub.iam_service.model.request.user.RegistrationUserRequest;
+import com.posthub.iamservice.model.request.user.LoginRequest;
+import com.posthub.iamservice.model.dto.user.UserProfileDTO;
+import com.posthub.iamservice.model.request.user.RegistrationUserRequest;
 
 public interface AuthService {
 

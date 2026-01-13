@@ -1,8 +1,8 @@
-package com.posthub.iam_service.kafka;
+package com.posthub.iamservice.kafka;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.posthub.iam_service.kafka.model.utils.PostHubService;
-import com.posthub.iam_service.kafka.model.utils.UtilMessage;
+import com.posthub.iamservice.kafka.model.utils.PostHubService;
+import com.posthub.iamservice.kafka.model.utils.UtilMessage;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import lombok.RequiredArgsConstructor;

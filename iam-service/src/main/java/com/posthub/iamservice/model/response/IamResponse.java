@@ -1,6 +1,6 @@
-package com.posthub.iam_service.model.response;
+package com.posthub.iamservice.model.response;
 
-import com.posthub.iam_service.model.constants.ApiMessage;
+import com.posthub.iamservice.model.constants.ApiMessage;
 import org.apache.commons.lang3.StringUtils;
 
 import java.io.Serializable;

@@ -1,6 +1,6 @@
-package com.posthub.iam_service.model.request.post;
+package com.posthub.iamservice.model.request.post;
 
-import com.posthub.iam_service.model.enums.PostSortField;
+import com.posthub.iamservice.model.enums.PostSortField;
 import lombok.Data;
 
 @Data

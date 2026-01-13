@@ -1,9 +1,9 @@
-package com.posthub.iam_service.mapper;
+package com.posthub.iamservice.mapper;
 
-import com.posthub.iam_service.model.dto.user.UserDTO;
-import com.posthub.iam_service.model.entity.Role;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.enums.RegistrationStatus;
+import com.posthub.iamservice.model.dto.user.UserDTO;
+import com.posthub.iamservice.model.entity.Role;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.enums.RegistrationStatus;
 import org.junit.jupiter.api.Test;
 import org.mapstruct.factory.Mappers;
 

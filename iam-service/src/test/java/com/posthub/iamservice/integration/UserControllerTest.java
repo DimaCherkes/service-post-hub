@@ -1,17 +1,17 @@
-package com.posthub.iam_service.integration;
+package com.posthub.iamservice.integration;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
-import com.posthub.iam_service.IamServiceApplication;
-import com.posthub.iam_service.model.dto.user.UserDTO;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.exception.InvalidDataException;
-import com.posthub.iam_service.model.request.user.NewUserRequest;
-import com.posthub.iam_service.model.request.user.UpdateUserRequest;
-import com.posthub.iam_service.model.response.IamResponse;
-import com.posthub.iam_service.repository.UserRepository;
-import com.posthub.iam_service.security.JwtTokenProvider;
+import com.posthub.iamservice.IamServiceApplication;
+import com.posthub.iamservice.model.dto.user.UserDTO;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.exception.InvalidDataException;
+import com.posthub.iamservice.model.request.user.NewUserRequest;
+import com.posthub.iamservice.model.request.user.UpdateUserRequest;
+import com.posthub.iamservice.model.response.IamResponse;
+import com.posthub.iamservice.repository.UserRepository;
+import com.posthub.iamservice.security.JwtTokenProvider;
 import lombok.Setter;
 import org.hibernate.Hibernate;
 import org.junit.jupiter.api.Assertions;

@@ -1,6 +1,6 @@
-package com.posthub.iam_service.model.request.comment;
+package com.posthub.iamservice.model.request.comment;
 
-import com.posthub.iam_service.model.enums.CommentSortField;
+import com.posthub.iamservice.model.enums.CommentSortField;
 import lombok.Data;
 
 @Data

@@ -1,15 +1,15 @@
-package com.posthub.iam_service.service;
+package com.posthub.iamservice.service;
 
-import com.posthub.iam_service.mapper.PostMapper;
-import com.posthub.iam_service.model.dto.post.PostDTO;
-import com.posthub.iam_service.model.entity.Post;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.exception.NotFoundException;
-import com.posthub.iam_service.model.request.post.NewPostRequest;
-import com.posthub.iam_service.repository.PostRepository;
-import com.posthub.iam_service.repository.UserRepository;
-import com.posthub.iam_service.service.impl.PostServiceImpl;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.mapper.PostMapper;
+import com.posthub.iamservice.model.dto.post.PostDTO;
+import com.posthub.iamservice.model.entity.Post;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.exception.NotFoundException;
+import com.posthub.iamservice.model.request.post.NewPostRequest;
+import com.posthub.iamservice.repository.PostRepository;
+import com.posthub.iamservice.repository.UserRepository;
+import com.posthub.iamservice.service.impl.PostServiceImpl;
+import com.posthub.iamservice.utils.ApiUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestInstance;

@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.entity;
+package com.posthub.iamservice.model.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

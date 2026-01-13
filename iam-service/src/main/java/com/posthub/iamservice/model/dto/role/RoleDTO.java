@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.dto.role;
+package com.posthub.iamservice.model.dto.role;
 
 import lombok.*;
 

@@ -1,5 +1,4 @@
-package com.posthub.iam_service.model.exception;
-
+package com.posthub.iamservice.model.exception;
 
 public class InvalidDataException extends RuntimeException {
     public InvalidDataException(String message) {

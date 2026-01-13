@@ -1,10 +1,10 @@
-package com.posthub.iam_service.kafka.service;
+package com.posthub.iamservice.kafka.service;
 
-import com.posthub.iam_service.kafka.MessageProducer;
-import com.posthub.iam_service.kafka.model.utils.ActionType;
-import com.posthub.iam_service.kafka.model.utils.PriorityType;
-import com.posthub.iam_service.kafka.model.utils.UtilMessage;
-import com.posthub.iam_service.model.constants.ApiKafkaMessage;
+import com.posthub.iamservice.kafka.MessageProducer;
+import com.posthub.iamservice.kafka.model.utils.ActionType;
+import com.posthub.iamservice.kafka.model.utils.PriorityType;
+import com.posthub.iamservice.kafka.model.utils.UtilMessage;
+import com.posthub.iamservice.model.constants.ApiKafkaMessage;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

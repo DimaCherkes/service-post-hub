@@ -1,9 +1,7 @@
-package com.posthub.iam_service.repository.criteria;
+package com.posthub.iamservice.repository.criteria;
 
-import com.posthub.iam_service.model.entity.Comment;
-import com.posthub.iam_service.model.entity.Post;
-import com.posthub.iam_service.model.request.comment.CommentSearchRequest;
-import com.posthub.iam_service.model.request.post.PostSearchRequest;
+import com.posthub.iamservice.model.entity.Comment;
+import com.posthub.iamservice.model.request.comment.CommentSearchRequest;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Predicate;

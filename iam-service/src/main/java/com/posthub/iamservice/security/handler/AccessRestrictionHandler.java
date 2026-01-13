@@ -1,6 +1,6 @@
-package com.posthub.iam_service.security.handler;
+package com.posthub.iamservice.security.handler;
 
-import com.posthub.iam_service.model.constants.ApiErrorMessage;
+import com.posthub.iamservice.model.constants.ApiErrorMessage;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.SneakyThrows;

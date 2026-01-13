@@ -1,7 +1,7 @@
-package com.posthub.iam_service.repository;
+package com.posthub.iamservice.repository;
 
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.model.enums.RegistrationStatus;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.model.enums.RegistrationStatus;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;

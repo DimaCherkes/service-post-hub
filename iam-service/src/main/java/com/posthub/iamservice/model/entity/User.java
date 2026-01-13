@@ -1,6 +1,6 @@
-package com.posthub.iam_service.model.entity;
+package com.posthub.iamservice.model.entity;
 
-import com.posthub.iam_service.model.enums.RegistrationStatus;
+import com.posthub.iamservice.model.enums.RegistrationStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Size;
 import lombok.Getter;

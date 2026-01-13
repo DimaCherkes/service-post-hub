@@ -1,16 +1,16 @@
-package com.posthub.iam_service.controller;
+package com.posthub.iamservice.controller;
 
-import com.posthub.iam_service.model.constants.ApiConstants;
-import com.posthub.iam_service.model.constants.ApiLogMessage;
-import com.posthub.iam_service.model.dto.post.PostDTO;
-import com.posthub.iam_service.model.dto.post.PostSearchDTO;
-import com.posthub.iam_service.model.request.post.NewPostRequest;
-import com.posthub.iam_service.model.request.post.PostSearchRequest;
-import com.posthub.iam_service.model.request.post.UpdatePostRequest;
-import com.posthub.iam_service.model.response.IamResponse;
-import com.posthub.iam_service.model.response.PaginationResponse;
-import com.posthub.iam_service.service.PostService;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.model.constants.ApiConstants;
+import com.posthub.iamservice.model.constants.ApiLogMessage;
+import com.posthub.iamservice.model.dto.post.PostDTO;
+import com.posthub.iamservice.model.dto.post.PostSearchDTO;
+import com.posthub.iamservice.model.request.post.NewPostRequest;
+import com.posthub.iamservice.model.request.post.PostSearchRequest;
+import com.posthub.iamservice.model.request.post.UpdatePostRequest;
+import com.posthub.iamservice.model.response.IamResponse;
+import com.posthub.iamservice.model.response.PaginationResponse;
+import com.posthub.iamservice.service.PostService;
+import com.posthub.iamservice.utils.ApiUtils;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -20,8 +20,6 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
-
-import java.security.Principal;
 
 @Slf4j
 @RestController

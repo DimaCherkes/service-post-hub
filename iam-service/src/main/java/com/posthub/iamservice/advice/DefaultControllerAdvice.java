@@ -1,11 +1,11 @@
-package com.posthub.iam_service.advice;
+package com.posthub.iamservice.advice;
 
-import com.posthub.iam_service.model.exception.CustomAccessDeniedException;
-import com.posthub.iam_service.model.exception.DataExistException;
-import com.posthub.iam_service.model.exception.InvalidPasswordException;
-import com.posthub.iam_service.model.exception.NotFoundException;
-import com.posthub.iam_service.model.response.IamResponse;
-import com.posthub.iam_service.security.JwtTokenProvider;
+import com.posthub.iamservice.model.exception.CustomAccessDeniedException;
+import com.posthub.iamservice.model.exception.DataExistException;
+import com.posthub.iamservice.model.exception.InvalidPasswordException;
+import com.posthub.iamservice.model.exception.NotFoundException;
+import com.posthub.iamservice.model.response.IamResponse;
+import com.posthub.iamservice.security.JwtTokenProvider;
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.MalformedJwtException;
 import io.jsonwebtoken.security.SignatureException;

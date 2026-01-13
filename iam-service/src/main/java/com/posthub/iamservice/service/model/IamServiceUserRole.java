@@ -1,4 +1,4 @@
-package com.posthub.iam_service.service.model;
+package com.posthub.iamservice.service.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -1,8 +1,8 @@
-package com.posthub.iam_service.security;
+package com.posthub.iamservice.security;
 
-import com.posthub.iam_service.model.entity.Role;
-import com.posthub.iam_service.model.entity.User;
-import com.posthub.iam_service.service.model.AuthenticationConstants;
+import com.posthub.iamservice.model.entity.Role;
+import com.posthub.iamservice.model.entity.User;
+import com.posthub.iamservice.service.model.AuthenticationConstants;
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.io.Decoders;
 import io.jsonwebtoken.security.Keys;

@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.response;
+package com.posthub.iamservice.model.response;
 
 import lombok.Builder;
 

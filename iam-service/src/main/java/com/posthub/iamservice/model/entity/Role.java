@@ -1,7 +1,7 @@
-package com.posthub.iam_service.model.entity;
+package com.posthub.iamservice.model.entity;
 
-import com.posthub.iam_service.service.model.IamServiceUserRole;
-import com.posthub.iam_service.utils.enum_converter.UserRoleTypeConverter;
+import com.posthub.iamservice.service.model.IamServiceUserRole;
+import com.posthub.iamservice.utils.enum_converter.UserRoleTypeConverter;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

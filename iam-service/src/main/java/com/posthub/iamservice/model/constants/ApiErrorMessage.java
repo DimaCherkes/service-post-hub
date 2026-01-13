@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.constants;
+package com.posthub.iamservice.model.constants;
 
 import lombok.RequiredArgsConstructor;
 

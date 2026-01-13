@@ -1,4 +1,4 @@
-package com.posthub.iam_service.kafka.model.utils;
+package com.posthub.iamservice.kafka.model.utils;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

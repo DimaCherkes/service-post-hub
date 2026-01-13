@@ -1,15 +1,15 @@
-package com.posthub.iam_service.controller;
+package com.posthub.iamservice.controller;
 
-import com.posthub.iam_service.model.constants.ApiLogMessage;
-import com.posthub.iam_service.model.dto.user.UserDTO;
-import com.posthub.iam_service.model.dto.user.UserSearchDTO;
-import com.posthub.iam_service.model.request.user.NewUserRequest;
-import com.posthub.iam_service.model.request.user.UpdateUserRequest;
-import com.posthub.iam_service.model.request.user.UserSearchRequest;
-import com.posthub.iam_service.model.response.IamResponse;
-import com.posthub.iam_service.model.response.PaginationResponse;
-import com.posthub.iam_service.service.UserService;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.model.constants.ApiLogMessage;
+import com.posthub.iamservice.model.dto.user.UserDTO;
+import com.posthub.iamservice.model.dto.user.UserSearchDTO;
+import com.posthub.iamservice.model.request.user.NewUserRequest;
+import com.posthub.iamservice.model.request.user.UpdateUserRequest;
+import com.posthub.iamservice.model.request.user.UserSearchRequest;
+import com.posthub.iamservice.model.response.IamResponse;
+import com.posthub.iamservice.model.response.PaginationResponse;
+import com.posthub.iamservice.service.UserService;
+import com.posthub.iamservice.utils.ApiUtils;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

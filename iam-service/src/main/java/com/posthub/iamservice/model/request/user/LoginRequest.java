@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.request.user;
+package com.posthub.iamservice.model.request.user;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotEmpty;

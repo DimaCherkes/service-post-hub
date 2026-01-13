@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.exception;
+package com.posthub.iamservice.model.exception;
 
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;

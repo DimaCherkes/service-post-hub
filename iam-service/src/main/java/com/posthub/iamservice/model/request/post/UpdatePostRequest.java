@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.request.post;
+package com.posthub.iamservice.model.request.post;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

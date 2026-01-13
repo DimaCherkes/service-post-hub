@@ -1,7 +1,7 @@
-package com.posthub.iam_service.service;
+package com.posthub.iamservice.service;
 
-import com.posthub.iam_service.model.entity.RefreshToken;
-import com.posthub.iam_service.model.entity.User;
+import com.posthub.iamservice.model.entity.RefreshToken;
+import com.posthub.iamservice.model.entity.User;
 
 public interface RefreshTokenService {
 

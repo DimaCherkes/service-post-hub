@@ -1,6 +1,6 @@
-package com.posthub.iam_service.utils;
+package com.posthub.iamservice.utils;
 
-import com.posthub.iam_service.model.constants.ApiConstants;
+import com.posthub.iamservice.model.constants.ApiConstants;
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
 

@@ -1,11 +1,11 @@
-package com.posthub.iam_service.service;
+package com.posthub.iamservice.service;
 
-import com.posthub.iam_service.model.dto.user.UserDTO;
-import com.posthub.iam_service.model.dto.user.UserSearchDTO;
-import com.posthub.iam_service.model.request.user.NewUserRequest;
-import com.posthub.iam_service.model.request.user.UpdateUserRequest;
-import com.posthub.iam_service.model.request.user.UserSearchRequest;
-import com.posthub.iam_service.model.response.PaginationResponse;
+import com.posthub.iamservice.model.dto.user.UserDTO;
+import com.posthub.iamservice.model.dto.user.UserSearchDTO;
+import com.posthub.iamservice.model.request.user.NewUserRequest;
+import com.posthub.iamservice.model.request.user.UpdateUserRequest;
+import com.posthub.iamservice.model.request.user.UserSearchRequest;
+import com.posthub.iamservice.model.response.PaginationResponse;
 import jakarta.validation.constraints.NotNull;
 import org.springframework.data.domain.Pageable;
 import org.springframework.security.core.userdetails.UserDetailsService;

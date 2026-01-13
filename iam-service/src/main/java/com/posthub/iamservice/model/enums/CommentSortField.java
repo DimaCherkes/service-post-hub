@@ -1,4 +1,4 @@
-package com.posthub.iam_service.model.enums;
+package com.posthub.iamservice.model.enums;
 
 public enum CommentSortField {
     MESSAGE,

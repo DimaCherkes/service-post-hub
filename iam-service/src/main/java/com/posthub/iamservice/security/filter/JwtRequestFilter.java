@@ -1,7 +1,7 @@
-package com.posthub.iam_service.security.filter;
+package com.posthub.iamservice.security.filter;
 
-import com.posthub.iam_service.model.constants.ApiErrorMessage;
-import com.posthub.iam_service.security.JwtTokenProvider;
+import com.posthub.iamservice.model.constants.ApiErrorMessage;
+import com.posthub.iamservice.security.JwtTokenProvider;
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.MalformedJwtException;
 import io.jsonwebtoken.SignatureException;

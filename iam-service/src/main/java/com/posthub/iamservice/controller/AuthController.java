@@ -1,13 +1,13 @@
-package com.posthub.iam_service.controller;
+package com.posthub.iamservice.controller;
 
-import com.posthub.iam_service.model.constants.ApiLogMessage;
-import com.posthub.iam_service.model.constants.ApiMessage;
-import com.posthub.iam_service.model.request.user.LoginRequest;
-import com.posthub.iam_service.model.dto.user.UserProfileDTO;
-import com.posthub.iam_service.model.request.user.RegistrationUserRequest;
-import com.posthub.iam_service.model.response.IamResponse;
-import com.posthub.iam_service.service.AuthService;
-import com.posthub.iam_service.utils.ApiUtils;
+import com.posthub.iamservice.model.constants.ApiLogMessage;
+import com.posthub.iamservice.model.constants.ApiMessage;
+import com.posthub.iamservice.model.request.user.LoginRequest;
+import com.posthub.iamservice.model.dto.user.UserProfileDTO;
+import com.posthub.iamservice.model.request.user.RegistrationUserRequest;
+import com.posthub.iamservice.model.response.IamResponse;
+import com.posthub.iamservice.service.AuthService;
+import com.posthub.iamservice.utils.ApiUtils;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.ExampleObject;

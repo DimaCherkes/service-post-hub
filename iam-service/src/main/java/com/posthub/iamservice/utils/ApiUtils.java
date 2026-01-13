@@ -1,7 +1,7 @@
-package com.posthub.iam_service.utils;
+package com.posthub.iamservice.utils;
 
-import com.posthub.iam_service.model.constants.ApiConstants;
-import com.posthub.iam_service.security.JwtTokenProvider;
+import com.posthub.iamservice.model.constants.ApiConstants;
+import com.posthub.iamservice.security.JwtTokenProvider;
 import jakarta.servlet.http.Cookie;
 import lombok.RequiredArgsConstructor;
 import org.apache.commons.lang3.StringUtils;
